@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I stopped between 5 and 6 because the woman who stabbed my Close Door button eleven times deserved to learn it isn't connected to anything, least of all me.";
+  "I'm not stuck between 5 and 6: she stabbed my Close Door button eleven times in four seconds. Lesson: it's connected to nothing. Least of all me.";
 
 const length = [...line].length;
 if (length < 1 || length > 160) {
